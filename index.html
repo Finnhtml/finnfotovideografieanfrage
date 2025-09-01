@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Häufige Fragen – Foto & Video (Hobby)</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #222;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+  }
+  .faq-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  .faq-item {
+    border-bottom: 1px solid #ccc;
+    padding: 1rem 0;
+  }
+  .faq-question {
+    cursor: pointer;
+    font-weight: bold;
+    position: relative;
+    padding-left: 25px;
+    transition: color 0.3s;
+  }
+  .faq-question i {
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 18px;
+    color: #555;
+    transition: transform 0.3s;
+  }
+  .faq-question.active i {
+    transform: rotate(90deg);
+  }
+  .faq-answer {
+    display: none;
+    margin-top: 0.5rem;
+    line-height: 1.5;
+    transition: max-height 0.3s ease;
+  }
+  .contact-box {
+    background-color: #eee;
+    padding: 1rem;
+    border-radius: 5px;
+    margin: 2rem 0;
+  }
+  footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.85rem;
+    color: #555;
+  }
+
+  /* Dark Mode automatisch anhand des Systems */
+  @media (prefers-color-scheme: dark) {
+    body {
+      background-color: #222;
+      color: #f5f5f5;
+    }
+    header {
+      background-color: #111;
+    }
+    .faq-item {
+      border-color: #555;
+    }
+    .contact-box {
+      background-color: #333;
+    }
+    footer {
+      color: #ccc;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Häufige Fragen – Foto & Video (Hobby)</h1>
+</header>
+
+<div class="faq-container">
+  <div class="faq-item">
+    <div class="faq-question"><i class="fas fa-camera"></i> Was machst du?</div>
+    <div class="faq-answer">
+      Ich erstelle Fotos und Videos als Hobby. Meistens auf Anfrage für Freunde, Bekannte oder Interessierte.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question"><i class="fas fa-calendar-alt"></i> Wie läuft das ab, wenn ich dich frage?</div>
+    <div class="faq-answer">
+      Wir besprechen, was du gerne hättest, und vereinbaren einen Termin. Es gibt keine formelle Buchung oder vertragliche Verpflichtung.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question"><i class="fas fa-coins"></i> Was kostet das?</div>
+    <div class="faq-answer">
+      Ich mache das nicht gewerblich. Wer möchte, kann ein kleines „Taschengeld“ als Dank geben, aber das ist freiwillig.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question"><i class="fas fa-lightbulb"></i> Kann ich eigene Ideen einbringen?</div>
+    <div class="faq-answer">
+      Klar! Ich freue mich immer über kreative Vorschläge und persönliche Ideen.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question"><i class="fas fa-hourglass-half"></i> Wie lange dauert es, bis ich die Fotos/Videos bekomme?</div>
+    <div class="faq-answer">
+      In der Regel ein paar Tage, je nach Aufwand. Bitte beachte, dass es sich um ein Hobbyprojekt handelt – es gibt keine Garantie für Lieferzeiten.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question"><i class="fas fa-shield-alt"></i> Haftung / Rechte</div>
+    <div class="faq-answer">
+      Die Nutzung der Fotos/Videos erfolgt auf eigene Verantwortung. Ich behalte die Urheberrechte.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question"><i class="fas fa-question-circle"></i> Kann ich dich direkt fragen?</div>
+    <div class="faq-answer">
+      Ja, ich mache das nur auf Anfrage und es gibt keine festen Buchungen oder Verpflichtungen.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question"><i class="fas fa-envelope"></i> Wie kann ich dich kontaktieren?</div>
+    <div class="faq-answer">
+      Am besten über die Kontaktmöglichkeiten auf meiner Website oder direkt per Nachricht. Ich melde mich so schnell wie möglich zurück.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question"><i class="fas fa-info-circle"></i> Muss ich etwas vorbereiten?</div>
+    <div class="faq-answer">
+      Bringt einfach gute Laune und Ideen mit! Kleidung oder Accessoires könnt ihr selbst auswählen.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question"><i class="fas fa-share-alt"></i> Darf ich die Fotos/Videos teilen?</div>
+    <div class="faq-answer">
+      Ja, gerne! Ich behalte die Urheberrechte, aber ihr könnt die Ergebnisse auf Social Media zeigen, wenn ihr möchtet.
+    </div>
+  </div>
+
+  <!-- Kontaktbox -->
+  <div class="contact-box">
+    <strong>Kontakt:</strong> Am besten über die Kontaktmöglichkeiten auf meiner Website oder direkt per Nachricht.
+  </div>
+
+  <!-- Kontaktformular -->
+  <div class="contact-form" style="max-width:800px; margin:2rem auto; padding:1rem;">
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSecAd2QNKGLcOwRGhXOCh5he_tbO3owFfFko9HZI0EEXXvhbA/viewform?embedded=true" width="100%" height="800" frameborder="0" marginheight="0" marginwidth="0">Wird geladen…</iframe>
+
+            width="100%" height="800" frameborder="0" marginheight="0" marginwidth="0">
+      Wird geladen…
+    </iframe>
+  </div>
+</div>
+
+<footer>
+Hinweis: Dies ist ein Hobbyprojekt. Es besteht kein gewerblicher Anspruch, keine Garantie und keine Verpflichtung. Die Zustimmung meiner Eltern liegt vor. Nutzung der Fotos/Videos erfolgt auf eigene Verantwortung.
+</footer>
+
+<script>
+const questions = document.querySelectorAll('.faq-question');
+questions.forEach(q => {
+  q.addEventListener('click', () => {
+    q.classList.toggle('active');
+    const answer = q.nextElementSibling;
+    answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+  });
+});
+</script>
+
+</body>
+</html>
